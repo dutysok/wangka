@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "S0BVckfJKY4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Administrator\\source\\repos\\wangka2\\wangka2\\wangka2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\sunnyui\\3.9.1\\sunnyui.3.9.1.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\sunnyui.common\\3.9.1\\sunnyui.common.3.9.1.nupkg.sha512"
+  ],
+  "logs": []
+}

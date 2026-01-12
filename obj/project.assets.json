@@ -1,0 +1,160 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0-windows7.0": {
+      "SunnyUI/3.9.1": {
+        "type": "package",
+        "dependencies": {
+          "SunnyUI.Common": "3.9.1"
+        },
+        "compile": {
+          "lib/net8.0-windows7.0/SunnyUI.dll": {}
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/SunnyUI.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      },
+      "SunnyUI.Common/3.9.1": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/SunnyUI.Common.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/SunnyUI.Common.dll": {
+            "related": ".xml"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SunnyUI/3.9.1": {
+      "sha512": "8EN056YL50u4mlgezZB6ptg6xNZKYe4ThRcpvDr7E177Jmf/Ieh/hyEQi7BzVyHprx4yXGI7q9t2UswXuvnMjA==",
+      "type": "package",
+      "path": "sunnyui/3.9.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE",
+        "README.md",
+        "SunnyUI.png",
+        "lib/net10.0-windows7.0/SunnyUI.dll",
+        "lib/net40/SunnyUI.dll",
+        "lib/net472/SunnyUI.dll",
+        "lib/net8.0-windows7.0/SunnyUI.dll",
+        "sunnyui.3.9.1.nupkg.sha512",
+        "sunnyui.nuspec"
+      ]
+    },
+    "SunnyUI.Common/3.9.1": {
+      "sha512": "qI9r3cd4Hc8a46fFiPdOFZz8c6c3Ai+SmB/CISIv5AA/lx+AitynESBsX68Q/IvtSj3iqEzJfbu0w7HTFeIQsw==",
+      "type": "package",
+      "path": "sunnyui.common/3.9.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "SunnyUI.png",
+        "lib/net10.0/SunnyUI.Common.dll",
+        "lib/net10.0/SunnyUI.Common.xml",
+        "lib/net40/SunnyUI.Common.dll",
+        "lib/net40/SunnyUI.Common.xml",
+        "lib/net472/SunnyUI.Common.dll",
+        "lib/net472/SunnyUI.Common.xml",
+        "lib/net8.0/SunnyUI.Common.dll",
+        "lib/net8.0/SunnyUI.Common.xml",
+        "sunnyui.common.3.9.1.nupkg.sha512",
+        "sunnyui.common.nuspec"
+      ]
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0-windows7.0": [
+      "SunnyUI >= 3.9.1"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\Administrator\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\Administrator\\source\\repos\\wangka2\\wangka2\\wangka2.csproj",
+      "projectName": "wangka2",
+      "projectPath": "C:\\Users\\Administrator\\source\\repos\\wangka2\\wangka2\\wangka2.csproj",
+      "packagesPath": "C:\\Users\\Administrator\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Administrator\\source\\repos\\wangka2\\wangka2\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\Administrator\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0-windows"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "10.0.100"
+    },
+    "frameworks": {
+      "net8.0-windows7.0": {
+        "targetAlias": "net8.0-windows",
+        "dependencies": {
+          "SunnyUI": {
+            "target": "Package",
+            "version": "[3.9.1, )"
+          }
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          },
+          "Microsoft.WindowsDesktop.App.WindowsForms": {
+            "privateAssets": "none"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
